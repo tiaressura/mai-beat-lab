@@ -4,6 +4,8 @@
 >
 > **Built with:** Electron, React, Tailwind, Tone.js; optional Python (Demucs) for piano mode · **Runs on:** Windows 10/11
 
+![Screenshot of the app](screenshots/app.png)
+
 ## Browser version
 
 Try it: **https://tiaressura.github.io/mai-beat-lab/**
