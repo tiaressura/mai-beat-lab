@@ -1,0 +1,61 @@
+{
+  "name": "mai-beat-lab",
+  "productName": "Mai Beat Lab",
+  "version": "0.1.0",
+  "description": "Beat sketchpad: generates genre-aware placeholder stems (Drums, Bass, Chords, Melody).",
+  "author": "Mai",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k -n vite,electron -c cyan,magenta \"vite\" \"wait-on tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .\"",
+    "build": "vite build",
+    "start": "vite build && electron .",
+    "dist": "vite build && electron-builder --win nsis",
+    "dist:dir": "vite build && electron-builder --win dir"
+  },
+  "dependencies": {
+    "@fontsource/m-plus-rounded-1c": "^5.2.5",
+    "@fontsource/orbitron": "^5.2.5",
+    "meyda": "^5.6.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@vitejs/plugin-react": "^4.6.0",
+    "concurrently": "^9.2.0",
+    "cross-env": "^7.0.3",
+    "electron": "^37.2.0",
+    "electron-builder": "^26.0.12",
+    "tailwindcss": "^4.1.11",
+    "vite": "^7.0.4",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "com.mai.maibeatlab",
+    "productName": "Mai Beat Lab",
+    "executableName": "MaiBeatLab",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Mai Beat Lab"
+    }
+  }
+}
