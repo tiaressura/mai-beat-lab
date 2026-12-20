@@ -17,6 +17,26 @@ Beat sketchpad: pick a genre, BPM and tags → get a 40-bar arrangement (Intro 8
 
 Electron + React + Tailwind v4 + Tone.js. Frost Take theme. All sounds are synthesised; fonts are bundled. **Runs fully offline** after the one-time `npm install`.
 
+## Install (Windows 10/11)
+
+1. On this page click **Code → Download ZIP**, then unzip it anywhere (for example your Desktop).
+2. Open the unzipped folder and double-click **`Build Mai Beat Lab.bat`**.
+   - If Node.js isn't installed, it installs it for you (via winget). Close the window and double-click the file again.
+   - It then downloads the packages it needs (internet needed this once) and builds the app. This takes a few minutes.
+3. When it's done, the app opens and a **Mai Beat Lab** shortcut is on your Desktop. After this it runs fully offline.
+
+**Optional, Piano mode** (separates a piano from a full song): double-click **`Setup Piano Mode.bat`** once. It needs Python 3.10–3.13 (installs 3.12 if missing) and downloads about 1–2 GB.
+
+## How to use
+
+1. **Beat Sketchpad** tab: under **Source**, keep **Genre only**.
+2. Pick a genre (Lo-Fi, Trap, Metalcore, …) and set the **BPM** with the slider.
+3. Click **Generate Beat**, then the **Play** button (or press Space). Use the **Mixer** to change the levels of drums, bass, chords and melody.
+4. Not happy? Click **New variation**. Changed settings? Click **Update beat**.
+5. Click **Download** to save the beat as WAV and MIDI files for your DAW.
+6. Have a song without drums? Click **Load song**, choose **My song** as the source, and it builds a beat that fits your tempo, key and sections.
+7. **Vocal Groove** tab: load a raw vocal and tag its sections on the waveform to see the rhythm of each part (tempo, pulse, pattern).
+
 ## Run / build
 
 | What | How |
