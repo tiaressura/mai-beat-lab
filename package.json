@@ -11,7 +11,8 @@
     "build": "vite build",
     "start": "vite build && electron .",
     "dist": "vite build && electron-builder --win nsis",
-    "dist:dir": "vite build && electron-builder --win dir"
+    "dist:dir": "vite build && electron-builder --win dir",
+    "build:web": "vite build --outDir docs"
   },
   "dependencies": {
     "@fontsource/m-plus-rounded-1c": "^5.2.5",

@@ -4,6 +4,13 @@
 >
 > **Built with:** Electron, React, Tailwind, Tone.js; optional Python (Demucs) for piano mode · **Runs on:** Windows 10/11
 
+## Browser version
+
+Try it: **https://tiaressura.github.io/mai-beat-lab/**
+
+This is the real app running in the browser. Beats download as files instead of going to a chosen folder, and Piano mode (Python separation) is desktop-only. Rebuild with `npm run build:web` (output in `docs/`).
+
+
 Beat sketchpad: pick a genre, BPM and tags → get a 40-bar arrangement (Intro 8 · Verse 16 · Chorus 8 · Bridge 8) of placeholder stems — Drums, Bass, Chords, Melody — that you can preview bar-by-bar and export as WAV.
 
 Electron + React + Tailwind v4 + Tone.js. Frost Take theme. All sounds are synthesised; fonts are bundled. **Runs fully offline** after the one-time `npm install`.
